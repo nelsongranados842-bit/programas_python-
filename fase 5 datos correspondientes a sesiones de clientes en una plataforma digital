@@ -1,0 +1,29 @@
+# Estudiante: Nelson Stiven Rincon Granados                                                
+# Numero de grupo:2204
+# Programa:Ingenieria elctronica.
+# Curso:Fundamentos de programacion.
+
+# Matriz con almenos 5 sesiones
+# Identificar[ID de los clientes, duracion(segundos),numero de clics]
+
+matriz_de_sesiones = [
+    [1, 225, 11],
+    [2, 50, 2],
+    [3, 48, 1],
+    [4, 200, 6],
+    [5, 185, 10]
+]
+
+def clasificar_sesiones(matriz):
+    for sesion in matriz:
+        id_cliente, duracion, num_clics = sesion
+        if duracion > 180 and num_clics > 8:
+            prioridad = "Alta"
+        elif duracion < 60 or num_clics < 3:
+            prioridad = "Baja"
+        else:
+            prioridad = "Media"
+
+        print(f"ID Cliente: {id_cliente} | Duración: {duracion} seg | Clics: {num_clics} | Prioridad: {prioridad}")
+
+clasificar_sesiones(matriz_de_sesiones)
